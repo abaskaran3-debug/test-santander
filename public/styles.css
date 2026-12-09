@@ -1,0 +1,48 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; color: #172b4d; background: #f7f8fc; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.masthead { display: flex; align-items: center; gap: 12px; padding: 18px max(24px, calc((100% - 1120px) / 2)); background: white; border-bottom: 1px solid #e0e5ef; }
+.brand-mark { display: grid; place-items: center; width: 32px; height: 32px; background: #1558d6; color: white; border-radius: 9px; font-weight: 800; }
+.badge { margin-left: auto; font-size: 10px; font-weight: 750; letter-spacing: 1px; background: #eaf0ff; color: #3159a0; padding: 7px 10px; border-radius: 5px; }
+main { max-width: 1168px; margin: auto; padding: 44px 24px 24px; }
+.intro { max-width: 700px; }
+.eyebrow { font-size: 11px; font-weight: 750; letter-spacing: 1.6px; color: #596a86; }
+h1 { margin: 12px 0; font-size: clamp(30px, 4vw, 44px); letter-spacing: -1.6px; line-height: 1.15; }
+.intro > p:not(.eyebrow) { color: #596a86; line-height: 1.7; font-size: 16px; }
+a { color: #1558d6; text-underline-offset: 3px; font-size: 13px; }
+.notice { margin: 26px 0; background: #eef3ff; border: 1px solid #d5e0fa; border-radius: 8px; padding: 13px 16px; font-size: 13px; color: #344f82; }
+.panel { background: white; border: 1px solid #e0e5ef; border-radius: 12px; padding: 24px; box-shadow: 0 3px 8px #172b4d04; }
+h2 { font-size: 19px; margin: 0 0 18px; letter-spacing: -.3px; }
+form { display: flex; align-items: end; gap: 16px; }
+.title-field { flex: 1; }
+label { display: block; font-size: 12px; font-weight: 650; margin-bottom: 7px; color: #52617b; }
+input, select, button { font: inherit; font-size: 14px; border-radius: 6px; }
+input, select { width: 100%; background: white; color: #172b4d; border: 1px solid #cbd3e1; padding: 10px 12px; min-height: 42px; }
+button { cursor: pointer; min-height: 42px; padding: 10px 16px; font-weight: 650; border: 1px solid transparent; }
+.primary { background: #1558d6; color: white; }
+.primary:hover { background: #1045a9; }
+.secondary { background: white; border-color: #cbd3e1; color: #43536e; }
+.secondary:hover { background: #edf1fa; }
+:focus-visible { outline: 3px solid #7fa8f8; outline-offset: 3px; }
+.board-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 34px 0 18px; }
+.board-heading h2 { margin: 8px 0 0; }
+.count { display: inline-block; vertical-align: middle; font-size: 11px; font-weight: 600; background: #e5e9f2; color: #52617b; border-radius: 5px; padding: 3px 7px; margin-left: 8px; letter-spacing: 0; }
+.filters { display: flex; gap: 14px; }
+.filters > div:first-child { width: min(100%, 340px); }
+#message { min-height: 20px; font-size: 13px; color: #43536e; margin: 12px 0; }
+.board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
+.column { min-height: 230px; background: #edf0f6; border-radius: 10px; padding: 16px; }
+h3 { font-size: 13px; font-weight: 700; margin: 0 0 18px; }
+.card { background: white; border: 1px solid #dfe4ee; border-radius: 8px; margin-top: 12px; padding: 16px; box-shadow: 0 2px 3px #172b4d06; }
+.card-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.issue-id { font-size: 11px; font-weight: 700; color: #62728d; }
+.priority { font-size: 10px; font-weight: 700; padding: 4px 7px; border-radius: 4px; }
+.high { background: #ffebe8; color: #aa3220; }
+.medium { background: #fff4d6; color: #7e5800; }
+.low { background: #e2f5ee; color: #226348; }
+h4 { font-size: 14px; line-height: 1.55; margin: 14px 0 20px; overflow-wrap: anywhere; }
+.status-label { font-size: 10px; }
+.card select { font-size: 12px; min-height: 36px; padding: 7px 9px; }
+.empty { color: #63728b; font-size: 13px; text-align: center; margin: 50px 0; }
+footer { margin-top: 32px; padding: 20px 0; color: #63728b; font-size: 12px; border-top: 1px solid #e0e5ef; }
+@media (max-width: 700px) { main { padding-top: 28px; } form { flex-wrap: wrap; } .title-field { flex-basis: 100%; } form > div:not(.title-field) { flex: 1; } .board { grid-template-columns: 1fr; } .filters { flex-wrap: wrap; } .filters > div { flex: 1 1 160px; } .panel { padding: 18px; } }

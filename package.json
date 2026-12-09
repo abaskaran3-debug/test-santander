@@ -1,0 +1,12 @@
+{
+  "name": "jira-coding-agent-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free local issue board for testing Jira coding agent changes.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
