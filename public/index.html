@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Jira coding agent · Demo board</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead"><span class="brand-mark" aria-hidden="true">J</span><strong>Agent playground</strong><span class="badge">LOCAL DEMO</span></header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">JIRA CODING AGENT / SANDBOX</p>
+      <h1 id="page-title">Small issues. Real progress.</h1>
+      <p>A simple board to explore agent-assisted development. Create an issue, move it forward, and try your next improvement.</p>
+      <a href="https://one-atlas-lupb.atlassian.net/browse/TS-12" target="_blank" rel="noopener noreferrer">Reference ticket: TS-12 ↗</a>
+    </section>
+    <aside class="notice">Sample data only. This board stores changes in this browser and does not connect to Jira.</aside>
+    <section class="panel" aria-labelledby="create-title">
+      <h2 id="create-title">What needs to happen?</h2>
+      <form id="issue-form">
+        <div class="title-field"><label for="title">Issue title</label><input id="title" name="title" placeholder="e.g. Add a priority filter" required maxlength="120" autocomplete="off"></div>
+        <div><label for="priority">Priority</label><select id="priority" name="priority"><option>Low</option><option selected>Medium</option><option>High</option></select></div>
+        <button type="submit" class="primary">+ Create issue</button>
+      </form>
+    </section>
+    <section aria-labelledby="board-title">
+      <div class="board-heading"><div><p class="eyebrow">YOUR WORKSPACE</p><h2 id="board-title">Demo board <span id="total" class="count">0</span></h2></div><button id="reset" type="button" class="secondary">Reset demo</button></div>
+      <div class="filters"><div><label for="search">Search issues</label><input id="search" type="search" placeholder="Search by title or ID"></div><div><label for="filter-priority">Filter priority</label><select id="filter-priority"><option value="">All priorities</option><option>Low</option><option>Medium</option><option>High</option></select></div></div>
+      <p id="message" role="status" aria-live="polite"></p>
+      <div id="board" class="board"></div>
+    </section>
+    <footer>Built for experimentation. Human review stays part of the workflow.</footer>
+    <noscript><p>This demo requires JavaScript. Enable it to use the issue board.</p></noscript>
+  </main>
+</body>
+</html>
